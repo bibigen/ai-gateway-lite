@@ -22,6 +22,25 @@
 | 控制台 | 总览看板（ECharts）、渠道管理、API Key、模型单价、调用日志分页、在线调试台 |
 | 工程化 | npm workspaces、双端 TS 严格检查、GitHub Actions CI、多阶段 Dockerfile、docker-compose、中英 README、MIT |
 
+## 运行效果
+
+**总览看板**：调用量、Token、费用、成功率与渠道分布，全部由真实调用日志算出。
+
+![总览看板](docs/screenshots/dashboard.png)
+
+**在线调试台**：一次真实的 SSE 流式请求，带 `request-id` 与耗时；内置 Mock 渠道，不需要任何上游 API Key 就能演示全链路。
+
+![在线调试台](docs/screenshots/playground.png)
+
+<details>
+<summary>更多截图：调用日志、渠道管理</summary>
+
+![调用日志](docs/screenshots/logs.png)
+
+![渠道管理](docs/screenshots/channels.png)
+
+</details>
+
 ## 快速开始
 
 要求：Node.js >= 20。无需数据库服务、无需原生编译、**无需任何 API Key** 即可跑通演示。

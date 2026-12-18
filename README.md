@@ -48,6 +48,27 @@ Its size is deliberate: ~30 source files, one process, one SQLite file, no Redis
 
 ---
 
+## Screenshots
+
+**Overview dashboard** — live call volume, token usage, cost, success rate and per-channel distribution, all computed from real request logs.
+
+![Overview dashboard](docs/screenshots/dashboard.png)
+
+**Live playground** — a real SSE stream through the gateway, showing `request-id` and latency. The bundled Mock channel means this works with no upstream API key.
+
+![Live playground](docs/screenshots/playground.png)
+
+<details>
+<summary>More screenshots: call logs and channel management</summary>
+
+![Call logs](docs/screenshots/logs.png)
+
+![Channel management](docs/screenshots/channels.png)
+
+</details>
+
+---
+
 ## Architecture
 
 ```mermaid
